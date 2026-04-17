@@ -1,0 +1,49 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider / JetBrains
+.idea/
+
+# Node (caso use frontend junto)
+node_modules/
+
+# Environment variables
+.env
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Publish
+wwwroot/dist/
+wwwroot/build/
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Blazor WASM
+wwwroot/_framework/
